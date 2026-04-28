@@ -1,0 +1,15 @@
+DENIED | shantell, **********, 8475624989
+SUCCESS | shantel, ***********, 251436789088
+DENIED | shantel, ***********, 25143678908
+DENIED | shantel, *********, 251436789089
+SUCCESS | shantellld, ***********, 251436789089
+DENIED |  , *************, 123456789012
+DENIED | 12345, **********, 098645646723
+SUCCESS | shantel , ***********, 185056246013
+SUCCESS | shantel , ***********, 185056246013
+SUCCESS | shantel , ***********, 185056246013
+SUCCESS | shantel , **********, 185056246013
+DENIED | shantyy, *********, 185056246013
+DENIED | shantyy, ***********, 18505626013
+SUCCESS | shantyy, ***********, 185056265013
+SUCCESS | shantel , ***********, 185056246013
